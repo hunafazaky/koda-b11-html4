@@ -2,7 +2,7 @@
 
 ## Tentang
 
-Ini adalah file HTML dalam rangka membuat layout HTML menggunakan table.
+Ini adalah file HTML dalam rangka membuat layout HTML menggunakan css layouting.
 
 ## Preview
 
