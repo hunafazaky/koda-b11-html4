@@ -2,7 +2,7 @@
 
 ## Tentang
 
-Ini adalah file HTML eksperimental, yaitu membuat layout HTML menggunakan table.
+Ini adalah file HTML dalam rangka membuat layout HTML menggunakan table.
 
 ## Preview
 
