@@ -9,6 +9,8 @@ div {
   min-height: 180px;
   border: 1px solid black;
   padding: 12px;
+  text-align: center;
+  line-height: 180px;
 }
 
 #container {
@@ -25,6 +27,7 @@ div {
 #aside {
   width: 30%;
   height: 100%;
+  line-height: 360px;
   position: absolute;
   top: 0;
   right: 0;
