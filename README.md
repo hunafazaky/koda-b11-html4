@@ -1,4 +1,4 @@
-# Layouting with Table
+# Layouting with CSS
 
 ## Tentang
 
@@ -38,40 +38,12 @@ File ini mengimplementasikan beberapa tag HTML beserta dengan atributnya sebagai
 
 ### Body
 
-- `<table></table>`
+- `<div></div>`
 
-  Merupakan tag untuk membuat tabel.
-
-- `<tbody></tbody>`
-
-  Merupakan tag untuk membuat konten pada tabel.
-
-- `<tr></tr>`
-
-  Merupakan tag untuk membuat baris pada tabel.
-
-- `<td></td>`
-
-  Merupakan tag untuk memberikan kolom data baru di dalam baris.
+  Merupakan tag untuk memisahkan layout.
 
 ## Attribute
 
-- `colspan=""`
+- `id=""`
 
-  Atribute milik `td` untuk menggabungkan dua kolom atau lebih.
-
-- `rowspan=""`
-
-  Atribute milik `td` untuk menggabungkan dua baris atau lebih.
-
-- `border=""`
-
-  Atribute milik `table` untuk memberikan garis tepi pada table.
-
-- `width=""`
-
-  Atribute milik `table` dan `td` untuk menentukan lebar.
-
-- `height=""`
-
-  Atribute milik `tr` untuk menentukan tinggi.
+  Atribute global untuk memberikan penanda unik pada sebuah tag.
