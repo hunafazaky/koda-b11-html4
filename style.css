@@ -1,0 +1,31 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0;
+}
+
+div {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 180px;
+  border: 1px solid black;
+  padding: 12px;
+}
+
+#container {
+  border: none;
+  padding: 0;
+  position: relative;
+}
+
+#section,
+#article {
+  width: 70%;
+}
+
+#aside {
+  width: 30%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
